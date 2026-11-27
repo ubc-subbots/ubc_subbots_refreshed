@@ -75,18 +75,17 @@ function Members() {
                     <div className="img-mask" />
                     <h2>Meet <strong>The Team</strong></h2>
                     <p className="content-text-large">
-                        United by curiosity and driven by purpose, our
-                        <br />
-                        {teamSize}+ team members bring unique skills and shared passion to every step of the journey!
+                        Our {teamSize}+ team members bring unique skills and shared passion to every step of the journey!
                     </p>
                 </div>
                 
             </section>
 
-            <div className="legend">
-                <FontAwesomeIcon icon={faAnchor} /> = Team Lead
+            <div className="legend-wrapper">
+                <div className="legend">
+                    <FontAwesomeIcon icon={faAnchor} /> = Team Lead
+                </div>
             </div>
-
 
             {Object.entries(membersByTeam).map(([team, teamMembers]) => (
                 <MemberFactory key={team} team={team} members={teamMembers} />

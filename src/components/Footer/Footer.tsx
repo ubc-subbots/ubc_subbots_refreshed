@@ -28,7 +28,7 @@ function Footer() {
                     <a onClick={() => navigateAndClose("/projects")}>Projects</a>
                     <a onClick={() => navigateAndClose("/members")}>Members</a>
                     {/* <a onClick={() => navigateAndClose("/robots")}>Robots</a> */}
-                    <a onClick={() => navigateAndClose("/sponsors")}>Sponsor</a>
+                    <a onClick={() => navigateAndClose("/sponsors")}>Sponsors</a>
                 </div>
 
             </div>
@@ -52,7 +52,6 @@ function Footer() {
                 </div>
 
             </div>
-
 
             <div className="credits">
 
