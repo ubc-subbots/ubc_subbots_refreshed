@@ -32,7 +32,7 @@
     "role": "member",
     "image": "artur_graefenstein.jpg",
     "media": {
-      "linkedIn": "linkedin.com/in/artur-graefenstein-b3a6a4301",
+      "linkedIn": "https://www.linkedin.com/in/agraefenstein",
       "instagram": "",
       "github": "",
       "email": "arturkag6002@gmail.com"
@@ -87,6 +87,19 @@
     "image": "",
     "media": {
       "linkedIn": "",
+      "instagram": "",
+      "github": "",
+      "email": ""
+    }
+  },
+  {
+    "team": "actuators",
+    "firstName": "Aldiyar",
+    "lastName": "Mukatay",
+    "role": "member",
+    "image": "aldiyar_mukatay.jpg",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/aldiyar-mukatay/",
       "instagram": "",
       "github": "",
       "email": ""
@@ -160,22 +173,22 @@
       "email": ""
     }
   },
-
-
-
   {
-    "team": "electrical",
-    "firstName": "Karl",
-    "lastName": "Santos",
-    "role": "lead",
+    "team": "admin",
+    "firstName": "Maxim",
+    "lastName": "Dansereau",
+    "role": "member",
     "image": "",
     "media": {
       "linkedIn": "",
       "instagram": "",
       "github": "",
-      "email": ""
+      "email": "mdans@student.ubc.ca"
     }
   },
+
+
+
   {
     "team": "electrical",
     "firstName": "Taran",
@@ -187,6 +200,19 @@
       "instagram": "",
       "github": "",
       "email": ""
+    }
+  },
+  {
+    "team": "electrical",
+    "firstName": "Hashaam",
+    "lastName": "Zafar",
+    "role": "lead",
+    "image": "hashaam_zafar.jpeg",
+    "media": {
+      "linkedIn": "https://linkedin.com/in/hashaamzafar",
+      "instagram": "",
+      "github": "",
+      "email": "hashaamzafar2003@protonmail.com"
     }
   },
   {
@@ -217,6 +243,32 @@
   },
   {
     "team": "electrical",
+    "firstName": "Spencer",
+    "lastName": "Mah",
+    "role": "member",
+    "image": "spencer_mah.jpg",
+    "media": {
+      "linkedIn": "",
+      "instagram": "",
+      "github": "",
+      "email": "spencer.mah@yahoo.com"
+    }
+  },
+  {
+    "team": "electrical",
+    "firstName": "Mah",
+    "lastName": "Jaylee",
+    "role": "member",
+    "image": "jaylee_mah.jpg",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/jaylee-mah-5533143a7/",
+      "instagram": "",
+      "github": "",
+      "email": ""
+    }
+  },
+  {
+    "team": "electrical",
     "firstName": "Jennifer",
     "lastName": "Tran",
     "role": "member",
@@ -230,12 +282,38 @@
   },
   {
     "team": "electrical",
+    "firstName": "Jasnoor",
+    "lastName": "Singh",
+    "role": "member",
+    "image": "jasnoor_singh.jpg",
+    "media": {
+      "linkedIn": "",
+      "instagram": "",
+      "github": "",
+      "email": ""
+    }
+  },
+  {
+    "team": "electrical",
     "firstName": "Emma",
     "lastName": "Zhu",
     "role": "member",
     "image": "emma_zhu.jpg",
     "media": {
       "linkedIn": "",
+      "instagram": "",
+      "github": "",
+      "email": ""
+    }
+  },
+  {
+    "team": "electrical",
+    "firstName": "Stefanie",
+    "lastName": "Yang",
+    "role": "member",
+    "image": "stefanie_yang.jpg",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/stefanie-yang-908a15381/",
       "instagram": "",
       "github": "",
       "email": ""
@@ -353,19 +431,6 @@
   },
   {
     "team": "software",
-    "firstName": "Hashaam",
-    "lastName": "Zafar",
-    "role": "lead",
-    "image": "hashaam_zafar.jpeg",
-    "media": {
-      "linkedIn": "https://linkedin.com/in/hashaamzafar",
-      "instagram": "",
-      "github": "",
-      "email": "hashaamzafar2003@protonmail.com"
-    }
-  },
-  {
-    "team": "software",
     "firstName": "Fei",
     "lastName": "Kuan",
     "role": "lead",
@@ -392,12 +457,12 @@
   },
   {
     "team": "software",
-    "firstName": "Joseph",
-    "lastName": "Deng",
+    "firstName": "Guangcheng",
+    "lastName": "Zhang",
     "role": "member",
-    "image": "joseph_deng.jpg",
+    "image": "guangcheng_zhang.JPG",
     "media": {
-      "linkedIn": "https://www.linkedin.com/in/josephdeng05",
+      "linkedIn": "https://www.linkedin.com/in/guangcheng-zhang-429947397/",
       "instagram": "",
       "github": "",
       "email": ""
@@ -405,10 +470,10 @@
   },
   {
     "team": "software",
-    "firstName": "Kevin",
-    "lastName": "Zhai",
+    "firstName": "Warren",
+    "lastName": "Dmello",
     "role": "member",
-    "image": "kevin_zhai.jpg",
+    "image": "warren_dmello.jpg",
     "media": {
       "linkedIn": "",
       "instagram": "",
@@ -418,25 +483,38 @@
   },
   {
     "team": "software",
-    "firstName": "Ethan",
-    "lastName": "Soon",
+    "firstName": "Eddie",
+    "lastName": "Yoshie",
     "role": "member",
-    "image": "ethan_soon.jpg",
+    "image": "eddie_yoshie.JPG",
     "media": {
-      "linkedIn": "https://www.linkedin.com/in/ethan-soon",
-      "instagram": "",
+      "linkedIn": "https://www.linkedin.com/in/eddie-yoshie",
+      "instagram": "https://www.instagram.com/edster_1121/",
       "github": "",
       "email": ""
     }
   },
   {
     "team": "software",
-    "firstName": "Yerassyl",
-    "lastName": "Abilkassym",
+    "firstName": "Maryam",
+    "lastName": "Sharifzadeh",
     "role": "member",
-    "image": "",
+    "image": "maryam_sharifzadeh.JPG",
     "media": {
-      "linkedIn": "",
+      "linkedIn": "https://www.linkedin.com/in/maryam-sharifzadeh/",
+      "instagram": "",
+      "github": "",
+      "email": "msharifzadeh95@gmail.com"
+    }
+  },
+  {
+    "team": "software",
+    "firstName": "Joy",
+    "lastName": "Tao",
+    "role": "member",
+    "image": "joy_tao.jpg",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/ubcjoytao?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "instagram": "",
       "github": "",
       "email": ""
@@ -457,14 +535,14 @@
   },
   {
     "team": "software",
-    "firstName": "Hank",
-    "lastName": "Wu",
+    "firstName": "Soren",
+    "lastName": "Caron",
     "role": "member",
-    "image": "hank_wu.jpg",
+    "image": "soren_caron.jpg",
     "media": {
-      "linkedIn": "https://www.linkedin.com/in/hank-wu-bb1606251/",
-      "instagram": "",
-      "github": "",
+      "linkedIn": "",
+      "instagram": "https://www.instagram.com/birdmaster06/",
+      "github": "https://github.com/Soren-Caron/",
       "email": ""
     }
   },
@@ -481,6 +559,8 @@
       "email": "garchakri@gmail.com"
     }
   },
+
+
 
   {
     "team": "sound localization",
@@ -518,13 +598,26 @@
     "media": {
       "linkedIn": "https://www.linkedin.com/in/wbella/",
       "instagram": "",
-      "github": "https://github.com/bella7898",
+      "github": "",
+      "email": "bella.wang.10@gmail.com"
+    }
+  },
+  {
+    "team": "sound localization",
+    "firstName": "Alexander",
+    "lastName": "Dakers",
+    "role": "member",
+    "image": "",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/alexanderdakers/",
+      "instagram": "",
+      "github": "",
       "email": ""
     }
   },
   {
     "team": "sound localization",
-    "firstName": "Mehreen Mohammed",
+    "firstName": "Mehreen",
     "lastName": "Arif",
     "role": "member",
     "image": "mehreen_arif.jpg",
@@ -557,6 +650,48 @@
     "media": {
       "linkedIn": "http://linkedin.com/in/elizabethlim09",
       "instagram": "https://www.instagram.com/elizabethj_lim/",
+      "github": "",
+      "email": ""
+    }
+  },
+
+
+
+  {
+    "team": "frames & enclosures",
+    "firstName": "Isaac",
+    "lastName": "Kang",
+    "role": "member",
+    "image": "isaac_kang.jpg",
+    "media": {
+      "linkedIn": "https://www.linkedin.com/in/isaac-kang-aba994374/",
+      "instagram": "",
+      "github": "",
+      "email": ""
+    }
+  },
+  {
+    "team": "frames & enclosures",
+    "firstName": "Enoch",
+    "lastName": "Chan",
+    "role": "member",
+    "image": "enoch_chan.jpg",
+    "media": {
+      "linkedIn": "",
+      "instagram": "",
+      "github": "",
+      "email": "chanenochyn@gmail.com"
+    }
+  },
+  {
+    "team": "frames & enclosures",
+    "firstName": "Taran",
+    "lastName": "Aujla",
+    "role": "member",
+    "image": "taran_aujla.jpg",
+    "media": {
+      "linkedIn": "",
+      "instagram": "",
       "github": "",
       "email": ""
     }
