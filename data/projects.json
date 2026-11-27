@@ -2,6 +2,7 @@
     {
         "title": "Software",
         "image": "/images/simulation.jpg",
+        "alt": "Robot in simulation software on computer",
         "description": "Whereas the other teams construct the mechanical body of our robots, the software team acts as Frankenstein, giving life and thought to the cold, uncaring steel carcass. Maybe that’s an overexaggeration, but our main goal is to program the various autonomous tasks required for competition through the utilization of various control systems and sensors.",
         "categories": ["Website / Design", "Computer Vision", "Data Centralization", "Autonomous Navigation"],
         "projects": [
@@ -42,6 +43,7 @@
     {
         "title": "Electrical",
         "image": "/images/camera_enclosure_electronics.jpg",
+        "alt": "Electronics in capsule like shape",
         "description": "On the electrical team, we design the embedded systems that bring functionalities to the robot. We design, prototype, and integrate electrical components to ensure the sub can complete its tasks during competition. We work with PCB's, FPGA's, and microcontrollers to bring these functionalities to life.",
         "categories": ["PCB Fabrication", "Voltage Regulation", "Wire Management", "Waterproofing"],
         "projects": [
@@ -66,6 +68,7 @@
     {
         "title": "Mechanical",
         "image": "/images/steelhead_stripped.jpg",
+        "alt": "Robot submarine metal framing",
         "description": "On the mechanical team, we design, prototype, and fabricate both the robot frame and all components that interact with the competition environment. We manufacture watertight enclosures, structural elements, and mechatronic assemblies built to withstand the challenges of underwater operation.",
         "categories": ["Enclosure Manufacturing", "Manipulator Design", "3D Printing", "Hydrodynamics"],
         "projects": [
