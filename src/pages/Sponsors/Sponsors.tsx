@@ -1,5 +1,6 @@
 import SponsorCatalog from '../../components/SponsorCatalog/SponsorCatalog.tsx';
-
+import { useLocation } from 'react-router-dom';
+import { useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons';
 import SubbotsLogo from '../../assets/icons/subbots.svg?react';
@@ -8,6 +9,20 @@ import './Sponsors.css';
 
 
 function Sponsors() {
+
+    const location = useLocation();
+    
+    useEffect(() => {
+        const targetClass = location.state?.targetClass;
+
+        if (!targetClass) return;
+
+        document
+            .querySelector(`.${targetClass}`)
+            ?.scrollIntoView({
+                behavior: "smooth"
+            });
+    }, [location.state]);
 
     return (
         <section className="Sponsors">

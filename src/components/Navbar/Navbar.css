@@ -8,7 +8,7 @@
     background-color: rgba(219, 223, 224, 0.8);
     backdrop-filter: blur(10px);
     height: auto;
-    max-height: 65px;
+    max-height: 178px;
     border-radius: 16px;
     /* filter: invert(1);
     mix-blend-mode: difference; */
@@ -21,10 +21,12 @@
     .navbar-inner {
         /* width: clamp(var(--minimum-content-width), 100%, var(--maximum-content-width)); */
         width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: var(--block-gap-reduced);
 
 
         .navbar-container {
-            margin-bottom: 15px;
             justify-content: space-between;
             align-items: center;
             display: flex;
@@ -74,6 +76,12 @@
             gap: 40px;
 
 
+            .menu {
+                height: 75%;
+                width: auto;
+                display: none;
+            }
+
             .searchbar {
                 border-bottom: 1px solid white;
                 display: flex;
@@ -82,17 +90,11 @@
                 gap: 100px;
                 border-bottom: 2px solid var(--black);
                 padding: 2px;
-            }
+                
 
-            .searchbar > h4 {
-                font-size: 16px;
-                font-weight: 400;
-            }
-
-            .menu {
-                height: 75%;
-                width: auto;
-                display: none;
+                > input {
+                    color: var(--black);
+                }
             }
         }
 

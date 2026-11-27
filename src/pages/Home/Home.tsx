@@ -1,5 +1,5 @@
-import { useNavigate } from 'react-router-dom';
-import { useRef, useLayoutEffect } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { useRef, useLayoutEffect, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUserPlus, faCircleRight } from '@fortawesome/free-solid-svg-icons';
 
@@ -28,6 +28,21 @@ function Home() {
             textAnimRefs.current.push(el);
         }
     };
+
+    const location = useLocation();
+
+    useEffect(() => {
+        const targetClass = location.state?.targetClass;
+
+        if (!targetClass) return;
+
+        document
+            .querySelector(`.${targetClass}`)
+            ?.scrollIntoView({
+                behavior: "smooth"
+            });
+    }, [location.state]);
+    
 
     useLayoutEffect(() => {
         if (!textAnimRefs.current) return;

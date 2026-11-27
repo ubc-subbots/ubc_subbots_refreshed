@@ -1,0 +1,100 @@
+[
+    {
+        "label": "Steelhead 3D Model",
+        "key": "model 3d 3dmodel robot steelhead",
+        "page": "/",
+        "target": "threejs-model"
+    },
+
+    {
+        "label": "Subbots Location",
+        "key": "location ubc buildspace map",
+        "page": "/",
+        "target": "embedded-map"
+    },
+
+    {
+        "label": "Software Team",
+        "key": "projects software coding",
+        "page": "/projects",
+        "target": "kwd-Software"
+    },
+
+    {
+        "label": "Electrical Team",
+        "key": "projects electrical embedded systems",
+        "page": "/projects",
+        "target": "kwd-Electrical"
+    },
+
+    {
+        "label": "Mechanical Team",
+        "key": "projects mechanical frame enclosure",
+        "page": "/projects",
+        "target": "kwd-Mechanical"
+    },
+
+    {
+        "label": "Localization Team",
+        "key": "projects controls localization pid slam lidar imu",
+        "page": "/projects",
+        "target": "kwd-Controls/Localization"
+    },
+
+    {
+        "label": "Simulations, gazebo, blender",
+        "key": "projects simulation gazebo blender model",
+        "page": "/projects",
+        "target": "kwd-Simulation"
+    },
+
+    {
+        "label": "Computer vision, machine learning, AI",
+        "key": "projects computer vision cv ai artifical intelligence machine learning",
+        "page": "/projects",
+        "target": "kwd-ComputerVision"
+    },
+
+    {
+        "label": "DevOps",
+        "key": "projects devops docker github dashboard lichtblick",
+        "page": "/projects",
+        "target": "kwd-DevOps"
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    },
+
+    {
+        "key": "",
+        "page": "",
+        "target": ""
+    }
+]

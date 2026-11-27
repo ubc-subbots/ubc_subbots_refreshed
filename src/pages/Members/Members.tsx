@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUser, faAnchor, faEnvelope } from '@fortawesome/free-solid-svg-icons';
@@ -27,12 +28,26 @@ function Members() {
     const [members, setMembers] = useState<Member[]>([]);
     const teamSize = members && members.length;
     
+    const location = useLocation();
+
     useEffect(() => {
         fetch('/data/members.json')
         .then((res) => res.json())
         .then(setMembers)
         .catch(console.error);
-    }, []);
+
+    
+        const targetClass = location.state?.targetClass;
+
+        if (!targetClass) return;
+
+        document
+            .querySelector(`.${targetClass}`)
+            ?.scrollIntoView({
+                behavior: "smooth"
+            });
+
+    }, [location.state]);
 
 
     const membersByTeam: Record<string, Member[]> = members.reduce(

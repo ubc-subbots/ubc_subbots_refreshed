@@ -8,7 +8,8 @@ interface ProjectItem {
     name: string;
     image: string;
     description: string;
-    resources: string[]
+    resources: string[];
+    alt: string;
 }
 
 
@@ -18,9 +19,10 @@ interface subteamProps {
     categories: string[];
     description: string;
     image: string;
+    alt: string;
 }
 
-function Subteam({ title, projects, categories, description, image }: subteamProps) {
+function Subteam({ title, projects, categories, description, image, alt }: subteamProps) {
 
     const categoryList = categories.map((item) => {
         return <p key={item}>{item}</p>
@@ -33,7 +35,7 @@ function Subteam({ title, projects, categories, description, image }: subteamPro
 
             <div className="subteam-inner">
 
-                <div className="subteam-header">
+                <div className={`subteam-header kwd-${title}`}>
 
                     <h2><strong>{title}</strong></h2>
                     <div className="divider" />
@@ -42,7 +44,7 @@ function Subteam({ title, projects, categories, description, image }: subteamPro
                 </div>
 
                 <div className="subteam-display">
-                    <img src={image} />
+                    <img src={image} alt={alt} />
                 </div>
 
                 <div className="subteam-content">

@@ -27,7 +27,7 @@ function ProjectItem({ projects }: projectItemProps) {
         return (
             <p 
                 key={item.name} 
-                className={`project-option ${currentProject.name === item.name ? "selected" : ""}`}
+                className={`project-option kwd-${item.name.split(' ').join('')} ${currentProject.name === item.name ? "selected" : ""}`}
                 onClick={() => setCurrentProject(item)}>
                 
                 {item.name}

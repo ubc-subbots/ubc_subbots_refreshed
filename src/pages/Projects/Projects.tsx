@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import Subteam from '../../components/Subteam/Subteam.tsx';
 import ProjectItem from '../../components/ProjectItem/ProjectItem.tsx';
@@ -20,18 +21,33 @@ interface Project {
     description: string;
     categories: string[];
     projects: ProjectItemStruct[];
+    alt: string;
 }
 
 function Projects() {
 
     const [projects, setProjects] = useState<Project[]>([]);
 
+    const location = useLocation();
+
     useEffect(() => {
         fetch('/data/projects.json')
         .then((res) => res.json())
         .then(setProjects)
         .catch(console.error);
-    }, []);
+
+
+        const targetClass = location.state?.targetClass;
+
+        if (!targetClass) return;
+
+        document
+            .querySelector(`.${targetClass}`)
+            ?.scrollIntoView({
+                behavior: "smooth"
+            });
+
+    }, [location.state]);
 
 
     const autoSubteamProjects = projects.map((item) => {
@@ -45,6 +61,7 @@ function Projects() {
                     categories={item.categories} 
                     description={item.description} 
                     image={item.image}
+                    alt={item.alt}
                 />
 
 
