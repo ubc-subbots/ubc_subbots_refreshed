@@ -1,5 +1,5 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope, faLocationDot } from '@fortawesome/free-solid-svg-icons';
+import { faEnvelope, faLocationDot, faPenToSquare } from '@fortawesome/free-solid-svg-icons';
 
 import './Contact.css';
 
@@ -39,8 +39,8 @@ function Contact() {
 
                     <div className="info-block">
                         <h3>Join Us</h3>
-                        Recruiting season is closed for the 2026/2027 season. Feel free to check back in January!
-                        {/* <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUbYELwPpUR4Pm5-y3rTqfhogp2Vr0QFNMyUvq0Uf545GwwA/viewform?usp=dialog">
+                        {/* Recruiting season is closed for the 2026/2027 season. Feel free to check back in January! */}
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUbYELwPpUR4Pm5-y3rTqfhogp2Vr0QFNMyUvq0Uf545GwwA/viewform?usp=dialog">
                             <button className="button-primary" disabled>
                                 Apply
                                 <FontAwesomeIcon icon={faPenToSquare} />
@@ -48,7 +48,7 @@ function Contact() {
                         </a>
                         <p className="subteam-note">
                             If you prefer not to apply via Google Forms, please contact us using one of the methods below, and we will make every effort to accommodate your request.
-                        </p> */}
+                        </p> 
                     </div>
 
                     <div className="info-block">
